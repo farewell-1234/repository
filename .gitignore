@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+# 应该要有但你没有的：
+application.yml
+application.properties
+application-*.yml
+application-*.properties
+*.yaml
+*.properties
